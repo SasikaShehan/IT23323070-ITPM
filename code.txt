@@ -1,0 +1,1 @@
+python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --wait-ms 12000 --type-delay-ms 150 --slow-mo-ms 1000 --save-every 1 --keep-open
